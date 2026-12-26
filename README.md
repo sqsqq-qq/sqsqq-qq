@@ -1,0 +1,38 @@
+![sqsqq-qq — игры и инструменты для трансляций](assets/banner.svg)
+
+Создаю **браузерные игры**, **моды для Minecraft** и **инструменты для трансляций CS2**. Мне интересно, как движение руки превращается в удар в игре, а данные матча — в живое табло на экране зрителя.
+
+## Избранные проекты
+
+| [Slap League · 3D-аркада](https://github.com/sqsqq-qq/slap-league) | [CS2 · Оверлей для OBS](https://github.com/sqsqq-qq/obs-esports-overlay) |
+|:---|:---|
+| [![Дуэль в Slap League](assets/game.jpg)](https://github.com/sqsqq-qq/slap-league) | [![Демонстрационное табло матча](assets/overlay.png)](https://github.com/sqsqq-qq/obs-esports-overlay) |
+| Удар зависит от замаха, скорости и точности. 20 боёв в кампании и дуэль на одном экране. | Счёт, таймер, радар и составы в реальном времени. Деморежим работает без запуска CS2. |
+| `Three.js` `WebGL` `Playwright` | `Node.js` `GSI` `Server-Sent Events` |
+
+## Моды для Minecraft Java 1.21.1
+
+| Проект | Что добавляет в игру | Загрузчик |
+|:---|:---|:---|
+| [Питбайки](https://github.com/sqsqq-qq/minecraft-pitbikes) | Мотоциклы с переключением передач, прыжками и балансом в воздухе | Fabric |
+| [Оповещения и сирена](https://github.com/sqsqq-qq/minecraft-redstone-alerts) | Приёмник сообщений Орловской области, который включает лампу или сирену через редстоун | NeoForge |
+| [Доступ в измерения](https://github.com/sqsqq-qq/minecraft-dimension-access) | Команды для открытия Незера и Энда всему серверу или отдельным игрокам | NeoForge |
+| [Декор полок](https://github.com/sqsqq-qq/minecraft-shelf-decor) | Объёмные предметы, которые можно поставить на полку и использовать | NeoForge |
+| [Уличная еда](https://github.com/sqsqq-qq/minecraft-street-food) | Торговая стойка, два рецепта хот-догов и рабочая одежда | NeoForge |
+
+## Технологии
+
+- **Браузер и 3D** · JavaScript, Three.js, HTML, CSS
+- **Модификации игр** · Java 21, Fabric, NeoForge, Gradle
+- **Сервер и данные** · Node.js, Python, Flask, SQLite — [пример анализа вакансий](https://github.com/sqsqq-qq/vacancy_app)
+- **Тестирование и сборка** · Playwright, pytest, Docker, GitHub Actions
+
+## Статистика GitHub
+
+<!-- stats:start -->
+| Проекты | Моды Minecraft | Языки | Три основных языка |
+|:--:|:--:|:--:|:--|
+| **8** | **5** | **6** | JavaScript 53.3% · Java 21.5% · HTML 9.5% |
+<!-- stats:end -->
+
+<sub>По открытым репозиториям с кодом, без форков и страницы профиля. Доли языков рассчитаны по объёму кода в байтах.</sub>
