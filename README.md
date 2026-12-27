@@ -10,6 +10,13 @@
 | Удар зависит от замаха, скорости и точности. 20 боёв в кампании и дуэль на одном экране. | Счёт, таймер, радар и составы в реальном времени. Деморежим работает без запуска CS2. |
 | `Three.js` `WebGL` `Playwright` | `Node.js` `GSI` `Server-Sent Events` |
 
+## Сайты
+
+| [Arena Cup](https://github.com/sqsqq-qq/esports-tournament-site) | [Edge](https://github.com/sqsqq-qq/barber-studio-3d) | [Forma](https://github.com/sqsqq-qq/barber-studio-light) |
+| :--- | :--- | :--- |
+| [![esports-tournament-site](assets/esports-tournament-site.jpg)](https://github.com/sqsqq-qq/esports-tournament-site) | [![barber-studio-3d](assets/barber-studio-3d.jpg)](https://github.com/sqsqq-qq/barber-studio-3d) | [![barber-studio-light](assets/barber-studio-light.jpg)](https://github.com/sqsqq-qq/barber-studio-light) |
+| Календарь турниров и результаты | Барбершоп с 3D-бритвой | Выбор услуг и мастера |
+
 ## Моды для Minecraft Java 1.21.1
 
 | Проект | Что добавляет в игру | Загрузчик |
@@ -32,7 +39,7 @@
 <!-- stats:start -->
 | Проекты | Моды Minecraft | Языки | Три основных языка |
 |:--:|:--:|:--:|:--|
-| **8** | **5** | **6** | JavaScript 53.3% · Java 21.5% · HTML 9.5% |
+| **11** | **5** | **6** | JavaScript 51.3% · Java 16.1% · CSS 15.0% |
 <!-- stats:end -->
 
 <sub>По открытым репозиториям с кодом, без форков и страницы профиля. Доли языков рассчитаны по объёму кода в байтах.</sub>
