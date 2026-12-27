@@ -18,6 +18,21 @@
 | Календарь турниров и результаты | Барбершоп с 3D-бритвой | Выбор услуг и мастера |
 
 <details>
+<summary>Arena Cup · турниры, регистрация и регламент</summary>
+
+| Календарь турниров | Arena Open · регистрация открыта |
+|:---|:---|
+| ![Календарь турниров](assets/arena-calendar.jpg) | ![Arena Open · регистрация открыта](assets/arena-open.jpg) |
+
+| Регистрация команды | Регламент CS2 |
+|:---|:---|
+| ![Регистрация команды](assets/arena-registration.jpg) | ![Регламент CS2](assets/arena-rules.jpg) |
+
+[Все экраны и мобильная версия](https://github.com/sqsqq-qq/esports-tournament-site#турниры)
+
+</details>
+
+<details>
 <summary>Барбершопы · услуги, цены и запись</summary>
 
 | Edge | Forma |
