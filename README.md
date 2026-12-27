@@ -10,6 +10,24 @@
 | Удар зависит от замаха, скорости и точности. 20 боёв в кампании и дуэль на одном экране. | Счёт, таймер, радар и составы в реальном времени. Деморежим работает без запуска CS2. |
 | `Three.js` `WebGL` `Playwright` | `Node.js` `GSI` `Server-Sent Events` |
 
+<details>
+<summary>Slap League · меню, карта лиг, бойцы и дуэль</summary>
+
+| Главное меню | Карта лиг |
+|:---|:---|
+| ![Главное меню](assets/slap-menu.jpg) | ![Карта лиг](assets/slap-leagues.jpg) |
+| ![Бойцы](assets/slap-fighters.jpg) | ![Дуэль](assets/slap-pair.jpg) |
+
+[Все экраны, включая мобильную версию](https://github.com/sqsqq-qq/slap-league#readme)
+
+</details>
+
+## [Telegram-бот для записи в барбершоп](https://github.com/sqsqq-qq/telegram-barber-booking)
+
+Клиент выбирает мастера и свободное время. При подтверждении бот повторно проверяет весь интервал визита, чтобы два человека не заняли одно окно. В репозитории есть [консольное демо без токена](https://github.com/sqsqq-qq/telegram-barber-booking#readme).
+
+[![Схема записи через Telegram](assets/booking.svg)](https://github.com/sqsqq-qq/telegram-barber-booking)
+
 ## Сайты
 
 | [Arena Cup](https://github.com/sqsqq-qq/esports-tournament-site) | [Edge](https://github.com/sqsqq-qq/barber-studio-3d) | [Forma](https://github.com/sqsqq-qq/barber-studio-light) |
@@ -64,7 +82,7 @@
 <!-- stats:start -->
 | Проекты | Моды Minecraft | Языки | Три основных языка |
 |:--:|:--:|:--:|:--|
-| **11** | **5** | **6** | JavaScript 51.3% · Java 16.1% · CSS 15.0% |
+| **12** | **5** | **6** | JavaScript 49.6% · CSS 15.7% · Java 15.4% |
 <!-- stats:end -->
 
 <sub>По открытым репозиториям с кодом, без форков и страницы профиля. Доли языков рассчитаны по объёму кода в байтах.</sub>
