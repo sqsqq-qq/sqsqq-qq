@@ -14,8 +14,18 @@
 
 | [Arena Cup](https://github.com/sqsqq-qq/esports-tournament-site) | [Edge](https://github.com/sqsqq-qq/barber-studio-3d) | [Forma](https://github.com/sqsqq-qq/barber-studio-light) |
 | :--- | :--- | :--- |
-| [![esports-tournament-site](assets/esports-tournament-site.jpg)](https://github.com/sqsqq-qq/esports-tournament-site) | [![barber-studio-3d](assets/barber-studio-3d.jpg)](https://github.com/sqsqq-qq/barber-studio-3d) | [![barber-studio-light](assets/barber-studio-light.jpg)](https://github.com/sqsqq-qq/barber-studio-light) |
+| [![esports-tournament-site](assets/esports-tournament-site.jpg)](https://github.com/sqsqq-qq/esports-tournament-site) | [![barber-studio-3d](assets/barber-studio-3d-preview.jpg)](https://github.com/sqsqq-qq/barber-studio-3d) | [![barber-studio-light](assets/barber-studio-light-preview.jpg)](https://github.com/sqsqq-qq/barber-studio-light) |
 | Календарь турниров и результаты | Барбершоп с 3D-бритвой | Выбор услуг и мастера |
+
+<details>
+<summary>Барбершопы · услуги, цены и запись</summary>
+
+| Edge | Forma |
+|:---|:---|
+| ![Edge — цены](assets/barber-studio-3d-prices.jpg) | ![Forma — цены](assets/barber-studio-light-prices.jpg) |
+| ![Edge — запись](assets/barber-studio-3d-visit.jpg) | ![Forma — запись](assets/barber-studio-light-visit.jpg) |
+
+</details>
 
 ## Моды для Minecraft Java 1.21.1
 
