@@ -1,8 +1,18 @@
 ![sqsqq-qq — веб-приложения, аналитика, игры, моды и OBS](assets/portfolio-web-v2.svg)
 
-В [анализаторе вакансий](https://github.com/sqsqq-qq/vacancy_app) можно сравнить требования работодателей к разным профессиям. В остальных проектах я работаю с **3D-графикой**, **игровой физикой** и **данными матчей в реальном времени**.
+Разрабатываю веб-приложения, игры и инструменты для трансляций. В [CareerLens](https://github.com/sqsqq-qq/CareerLens) можно проверить, какие навыки из вакансии уже встречаются в ваших проектах. Для сравнения требований к разным профессиям есть отдельный [анализатор вакансий](https://github.com/sqsqq-qq/vacancy_app).
 
 ## Избранные проекты
+
+### [CareerLens · Подбор вакансий по проектам](https://github.com/sqsqq-qq/CareerLens)
+
+**Демо-версия 1.0 · В процессе разработки**
+
+Загрузите папку проекта или укажите профиль GitHub. CareerLens сопоставит технологии с требованиями вакансий и поможет подготовить резюме в PDF или Word.
+
+[![Обзор CareerLens на демонстрационных данных](https://raw.githubusercontent.com/sqsqq-qq/CareerLens/main/preview.png)](https://github.com/sqsqq-qq/CareerLens)
+
+`Python` `SQLite` `JavaScript` · [Запуск и планы развития](https://github.com/sqsqq-qq/CareerLens#readme)
 
 | [Slap League · 3D-аркада](https://github.com/sqsqq-qq/slap-league) | [CS2 · Оверлей для OBS](https://github.com/sqsqq-qq/obs-esports-overlay) |
 |:---|:---|
@@ -86,4 +96,3 @@
 <!-- stats:end -->
 
 <sub>По открытым репозиториям с кодом, без форков и страницы профиля. Доли языков рассчитаны по объёму кода в байтах.</sub>
-
